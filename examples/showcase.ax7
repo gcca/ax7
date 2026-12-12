@@ -1,0 +1,37 @@
+acc = 2026
+
+add :: (x, y) => x + y.
+
+div :: (x, y) {
+    if y == 0
+        fail.
+
+    x / y.
+}
+
+twice :: (x) => 2.0 * x.
+
+main :: {
+    acc = acc + 1
+    acc = acc - 1
+    acc = acc * 1
+    acc = acc / 1
+
+    acc += 1
+    acc -= 1
+    acc *= 1
+    acc /= 1
+
+    acc++
+    acc--
+    ++acc
+    --acc
+
+    if acc > 2029 {
+        print("Inf: %d", acc)
+    } else {
+        print("Sup: %d", acc)
+    }
+}
+
+main()
